@@ -26,7 +26,7 @@ The project includes:
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- XGBoost
+- GradientBoostingRegressor
 - Joblib
 - Google Colab
 
@@ -56,8 +56,7 @@ The project includes:
 
 Models used:
 - Linear Regression
-- Random Forest Regressor
-- XGBoost Regressor
+- GradientBoostingRegressor
 
 ### 6. Model Evaluation
 
@@ -77,8 +76,7 @@ Evaluation metrics:
 | Model | Performance |
 |-------|-------------|
 | Linear Regression | Good Baseline |
-| Random Forest Regressor | High Accuracy |
-| XGBoost Regressor | Best Performance |
+| Gradient Boosting Regressor | Best Performance |
 
 ---
 
